@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1153,
+  "structure": "umbrella",
+  "slug": "mytoowoomba-com-105",
+  "project": "business-directory-toowoomba-how-to-choose-ca48eeb9d727d8bc70e8",
+  "parent_t1_ref": "mytoowoomba-com-152",
+  "node_role": "feeder",
+  "money_target": "mytoowoomba.com.au",
+  "primary_kw": "business directory toowoomba how to choose",
+  "intended_url": "https://sitesau.github.io/mytoowoomba-com-105/",
+  "tier": "T2",
+  "writeback_nonce": "51813190850364d1",
+  "links": [
+    {
+      "target_url": "https://sites-e470-2.web.app/business-directory-toowoomba-cost-guide-09ea2deb965c0386fb96c4a/",
+      "anchor": "the business directory toowoomba cost guide overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
